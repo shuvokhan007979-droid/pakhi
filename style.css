@@ -1,0 +1,91 @@
+body {
+  margin: 0;
+  padding: 0;
+  background: #0a0010;
+  color: white;
+  font-family: Arial, sans-serif;
+  text-align: center;
+  overflow: hidden;
+}
+.title {
+  margin-top: 20px;
+  font-size: 55px;
+  font-family: 'Great Vibes', cursive;
+  text-shadow: 0 0 25px red, 0 0 45px red;
+}
+.rose-container {
+  display: flex;
+  justify-content: center;
+  margin-top: 20px;
+  perspective: 1000px;
+}
+.rose3d {
+  width: 200px;
+  height: 350px;
+  transform-style: preserve-3d;
+  animation: spin 8s linear infinite;
+}
+@keyframes spin {
+  from { transform: rotateY(0deg); }
+  to { transform: rotateY(360deg); }
+}
+.petal {
+  width: 80px;
+  height: 130px;
+  background: linear-gradient(to bottom, #ff0033, #cc0022);
+  position: absolute;
+  border-radius: 60% 60% 0 0;
+  top: 40px;
+  left: 60px;
+  transform-origin: bottom center;
+  box-shadow: 0 0 30px red, 0 0 60px red;
+}
+.p1 { transform: rotateY(0deg) rotateX(20deg); }
+.p2 { transform: rotateY(60deg) rotateX(20deg); }
+.p3 { transform: rotateY(120deg) rotateX(20deg); }
+.p4 { transform: rotateY(180deg) rotateX(20deg); }
+.p5 { transform: rotateY(240deg) rotateX(20deg); }
+.p6 { transform: rotateY(300deg) rotateX(20deg); }
+.center {
+  width: 70px;
+  height: 70px;
+  background: #ff4d4d;
+  position: absolute;
+  top: 100px;
+  left: 65px;
+  border-radius: 50%;
+  box-shadow: 0 0 30px #ff4d4d, 0 0 60px red;
+  transform: translateZ(20px);
+}
+.stem {
+  width: 12px;
+  height: 200px;
+  background: #0f0;
+  position: absolute;
+  top: 150px;
+  left: 95px;
+  box-shadow: 0 0 20px #0f0;
+  transform: translateZ(-10px);
+}
+.leaf {
+  width: 80px;
+  height: 45px;
+  background: #00ff66;
+  border-radius: 50%;
+  position: absolute;
+  box-shadow: 0 0 20px #00ff66;
+}
+.l1 { top: 230px; left: 30px; transform: rotate(-25deg) translateZ(10px); }
+.l2 { top: 260px; left: 110px; transform: rotate(25deg) translateZ(10px); }
+.msg {
+  margin-top: 10px;
+  font-size: 22px;
+  text-shadow: 0 0 15px pink;
+  padding: 10px;
+}
+#love {
+  position: fixed;
+  top: 0;
+  left: 0;
+  pointer-events: none;
+}
